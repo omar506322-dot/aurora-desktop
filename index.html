@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora — تجربة زجاجية فاخرة لنظام Windows</title>
+<link rel="icon" href="aurora.png">
+<style>
+  :root { --a:#8de9dc; --b:#b39bff; --text:#f5f7fb; --muted:#aab0c0; --glass:rgba(255,255,255,.06); --rim:rgba(255,255,255,.10); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI Variable Text","Segoe UI",Tahoma,sans-serif; color:var(--text); background:#0c0e15; min-height:100vh; overflow-x:hidden; }
+  .sky { position:fixed; inset:0; z-index:-1; background:
+      radial-gradient(60% 50% at 20% 10%, rgba(141,233,220,.18), transparent 70%),
+      radial-gradient(50% 45% at 85% 20%, rgba(179,155,255,.20), transparent 70%),
+      radial-gradient(70% 60% at 50% 100%, rgba(80,120,255,.10), transparent 70%), #0c0e15; }
+  .wrap { max-width:1040px; margin:0 auto; padding:56px 24px 72px; }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:44px; height:44px; border-radius:10px; }
+  header .name { font-weight:600; font-size:20px; }
+  .lang { margin-inline-start:auto; background:var(--glass); border:1px solid var(--rim); color:var(--text); border-radius:8px; padding:7px 14px; cursor:pointer; font:inherit; font-size:13px; }
+  .hero { text-align:center; padding:72px 0 40px; }
+  .hero h1 { font-size:clamp(34px,6vw,60px); font-weight:600; letter-spacing:-.01em; line-height:1.15; }
+  .hero h1 span { background:linear-gradient(120deg,var(--a),var(--b)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero p { color:var(--muted); font-size:18px; margin:18px auto 34px; max-width:620px; line-height:1.7; }
+  .dl { display:inline-flex; align-items:center; gap:12px; background:linear-gradient(120deg,var(--a),var(--b)); color:#101218; font-weight:600; font-size:17px; text-decoration:none; padding:15px 30px; border-radius:10px; box-shadow:0 12px 40px rgba(141,160,255,.25); transition:transform .2s ease, box-shadow .2s ease; }
+  .dl:hover { transform:translateY(-2px); box-shadow:0 16px 50px rgba(141,160,255,.35); }
+  .meta { color:var(--muted); font-size:13px; margin-top:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:56px; }
+  .card { background:var(--glass); border:1px solid var(--rim); border-radius:12px; padding:20px; backdrop-filter:blur(20px); }
+  .card h3 { font-size:15px; font-weight:600; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:13.5px; line-height:1.7; }
+  .card .ic { width:30px; height:30px; border-radius:8px; background:linear-gradient(120deg,rgba(141,233,220,.25),rgba(179,155,255,.25)); display:grid; place-items:center; margin-bottom:12px; font-size:15px; }
+  h2 { font-size:22px; font-weight:600; margin:60px 0 16px; }
+  ol { padding-inline-start:22px; color:var(--muted); line-height:2; font-size:14.5px; }
+  ol b { color:var(--text); font-weight:600; }
+  code { font-family:Consolas,monospace; background:rgba(255,255,255,.07); padding:2px 7px; border-radius:5px; font-size:12.5px; direction:ltr; unicode-bidi:embed; }
+  .two { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  footer { color:#6f7586; font-size:12.5px; text-align:center; margin-top:64px; line-height:1.8; }
+  [data-en] { display:none; }
+  html[lang=en] [data-ar] { display:none; } html[lang=en] [data-en] { display:revert; }
+</style>
+</head>
+<body>
+<div class="sky"></div>
+<div class="wrap">
+  <header>
+    <img src="aurora.png" alt="">
+    <div class="name"><span data-ar>أورورا</span><span data-en>Aurora</span></div>
+    <button class="lang" onclick="toggleLang()"><span data-ar>English</span><span data-en>العربية</span></button>
+  </header>
+
+  <section class="hero">
+    <h1><span data-ar>واجهة Windows <span>زجاجية</span> وسلسة</span><span data-en>A fluid, <span>glass</span> Windows experience</span></h1>
+    <p data-ar>شريط تطبيقات زجاجي عائم، لوحة إعدادات سريعة، Alt+Tab زجاجي، مؤشر حي، ومؤشرات صوت أنيقة. بالعربية والإنجليزية.</p>
+    <p data-en>A floating glass dock, quick settings, glass Alt+Tab, a living cursor and elegant volume indicators. In Arabic and English.</p>
+    <a class="dl" href="https://github.com/omar506322-dot/aurora-desktop/releases/latest/download/AuroraSetup.exe">
+      <span>⬇</span><span data-ar>تنزيل أورورا لنظام Windows</span><span data-en>Download Aurora for Windows</span>
+    </a>
+    <div class="meta"><span data-ar>الإصدار 1.0.0 · Windows 11 (و Windows 10 بقدر الإمكان) · ‎72 MB · لا يحتاج صلاحيات المسؤول</span><span data-en>Version 1.0.0 · Windows 11 (Windows 10 where possible) · 72 MB · no admin rights needed</span></div>
+  </section>
+
+  <div class="grid">
+    <div class="card"><div class="ic">▭</div><h3 data-ar>شريط زجاجي</h3><h3 data-en>Glass dock</h3><p data-ar>يظهر على سطح المكتب ويختفي داخل التطبيقات، ويظهر عند تحريك الماوس لأسفل الشاشة.</p><p data-en>Shown on the desktop, hidden inside apps, revealed at the bottom edge.</p></div>
+    <div class="card"><div class="ic">◐</div><h3 data-ar>إعدادات سريعة</h3><h3 data-en>Quick settings</h3><p data-ar>الساعة، Wi-Fi مع اختيار الشبكة، الصوت، الميكروفون، اللغة، الإشعارات والوسائط.</p><p data-en>Clock, Wi-Fi with network picker, volume, mic, keyboard, notifications and media.</p></div>
+    <div class="card"><div class="ic">⇆</div><h3 data-ar>Alt+Tab زجاجي</h3><h3 data-en>Glass Alt+Tab</h3><p data-ar>معاينات حية للنوافذ مع تنقل سلس بلوحة المفاتيح.</p><p data-en>Live window previews with smooth keyboard navigation.</p></div>
+    <div class="card"><div class="ic">➶</div><h3 data-ar>مؤشر حي</h3><h3 data-en>Living cursor</h3><p data-ar>يتجه رأس المؤشر بهدوء نحو اتجاه الحركة دون أي تأثير على دقة النقر.</p><p data-en>The tip gently turns toward your motion without affecting click precision.</p></div>
+  </div>
+
+  <h2 data-ar>التثبيت</h2><h2 data-en>Install</h2>
+  <div class="two">
+    <div class="card">
+      <ol data-ar>
+        <li>نزّل <b>AuroraSetup.exe</b> وافتحه.</li>
+        <li>إذا ظهر تحذير SmartScreen: اضغط <b>مزيد من المعلومات</b> ثم <b>تشغيل على أي حال</b> (البرنامج غير موقّع رقميًا بعد).</li>
+        <li>اضغط <b>تثبيت</b>. يتم التثبيت لحسابك فقط ويعمل تلقائيًا مع بدء Windows.</li>
+      </ol>
+      <ol data-en>
+        <li>Download <b>AuroraSetup.exe</b> and open it.</li>
+        <li>If SmartScreen warns you: click <b>More info</b> then <b>Run anyway</b> (the app is not code-signed yet).</li>
+        <li>Click <b>Install</b>. It installs for your account only and starts with Windows.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <ol data-ar>
+        <li><b>إزالة التثبيت:</b> الإعدادات ← التطبيقات ← أورورا ← إلغاء التثبيت، أو من قائمة ابدأ: «إزالة تثبيت أورورا».</li>
+        <li><b>استعادة فورية:</b> <code>Ctrl+Alt+Shift+F12</code> يُنهي أورورا ويعيد شريط المهام والمؤشر.</li>
+        <li><b>فتح الإعدادات السريعة:</b> <code>Ctrl+Alt+Q</code></li>
+      </ol>
+      <ol data-en>
+        <li><b>Uninstall:</b> Settings → Apps → Aurora → Uninstall, or Start menu → “Uninstall Aurora”.</li>
+        <li><b>Instant restore:</b> <code>Ctrl+Alt+Shift+F12</code> quits Aurora and restores the taskbar and cursor.</li>
+        <li><b>Quick settings:</b> <code>Ctrl+Alt+Q</code></li>
+      </ol>
+    </div>
+  </div>
+
+  <footer>
+    SHA-256 (AuroraSetup.exe): <code id="sha">8d7d4eb297f7dc658dae961ee7a80c58e12d58161b94d9ecf5e19adcd71c6b0d</code><br>
+    <span data-ar>أورورا تطبيق مستقل يعمل على جهازك بالكامل ولا يرسل أي بيانات.</span><span data-en>Aurora is a standalone app that runs entirely on your PC and sends no data.</span>
+  </footer>
+</div>
+<script>
+  function toggleLang() {
+    const h = document.documentElement, en = h.lang !== 'en';
+    h.lang = en ? 'en' : 'ar'; h.dir = en ? 'ltr' : 'rtl';
+    try { localStorage.setItem('aurora-lang', h.lang); } catch (e) {}
+  }
+  try {
+    const saved = localStorage.getItem('aurora-lang');
+    const want = saved || ((navigator.language || 'ar').startsWith('ar') ? 'ar' : 'en');
+    if (want === 'en') toggleLang();
+  } catch (e) {}
+</script>
+</body>
+</html>
