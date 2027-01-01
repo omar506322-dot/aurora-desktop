@@ -2,7 +2,7 @@
 
 # مواقيت الصلاة
 
-أوقات الصلاة لمدينتك مع الأذان والإقامة، ومصحف كامل بالتلاوة، وبوصلة القبلة.
+أوقات الصلاة لمدينتك مع الأذان والإقامة بأصوات تختارها، ومصحف كامل بالتلاوة، وأذكار الصباح والمساء والأدعية، وبوصلة القبلة.
 
 ## استخدمه
 
@@ -26,9 +26,12 @@
 ## المصادر والحقوق
 
 - نص القرآن وخطه: مجمع الملك فهد لطباعة المصحف الشريف، رواية حفص، عن quran.ws، ‏CC BY 4.0.
-- التلاوات: Islamic Network، وحقوقها لأصحابها.
-- الأذان: [الحرم المكي 2013](https://commons.wikimedia.org/wiki/File:Adhan,_Great_Mosque_of_Mecca_-_Jan_21,_2013.webm)، تسجيل Seyfula Islam، ‏CC BY 3.0، ويبدأ من الثانية السادسة.
-- الإقامة: Aishatu98، ‏CC0.
+- التلاوات: Islamic Network وEveryAyah، وحقوقها لأصحابها.
+- أصوات المؤذنين والمقيمين: AlAdhan وأرشيف الإنترنت وويكيميديا كومنز، وحقوقها لأصحابها.
+- أذكار الصباح والمساء: [Seen Arabic](https://github.com/Seen-Arabic/Morning-And-Evening-Adhkar-DB)، رخصة MIT.
+- الأدعية: كتاب حصن المسلم لسعيد بن وهف القحطاني، عن [rn0x](https://github.com/rn0x/Adhkar-json).
+- الأذان الافتراضي: [الحرم المكي 2013](https://commons.wikimedia.org/wiki/File:Adhan,_Great_Mosque_of_Mecca_-_Jan_21,_2013.webm)، تسجيل Seyfula Islam، ‏CC BY 3.0، ويبدأ من الثانية السادسة.
+- الإقامة الاحتياطية: Aishatu98، ‏CC0.
 - الصورة: جامع السلطان أحمد، تصوير Bigdaddy1204، ملكية عامة.
 - الخطوط: Reem Kufi وIBM Plex Sans Arabic، برخصة OFL. الرخص في `licenses/`.
 

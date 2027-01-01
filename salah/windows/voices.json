@@ -1,0 +1,255 @@
+{
+ "calls": {
+  "a-makkah": [
+   "https://upload.wikimedia.org/wikipedia/commons/a/a7/Adhan%2C_Great_Mosque_of_Mecca_-_Jan_21%2C_2013.webm",
+   "video/webm"
+  ],
+  "a-mulla": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/027-ali_mulla__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-majed": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/012-maged-ebrahem__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-farouk": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/021-farok-hdrawe__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-naif": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/008-naif-fada__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-raml": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/010-mohamed-raml__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-zabadi": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/015-hsan-zabad__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-rajab": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/016-hosan-ragab__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-sami": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/006-same-geuole__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-kamal": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/007-omar-yousf-kamal__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-najdi": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/014-kamel-nagde__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-afifi": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/017-hosan-afefe__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-afasy": [
+   "https://cdn.aladhan.com/audio/adhans/a9.mp3",
+   "audio/mpeg"
+  ],
+  "a-afasy2": [
+   "https://cdn.aladhan.com/audio/adhans/a7.mp3",
+   "audio/mpeg"
+  ],
+  "a-nafees": [
+   "https://cdn.aladhan.com/audio/adhans/a1.mp3",
+   "audio/mpeg"
+  ],
+  "a-zahrani": [
+   "https://cdn.aladhan.com/audio/adhans/a11-mansour-al-zahrani.mp3",
+   "audio/mpeg"
+  ],
+  "a-ozcan": [
+   "https://cdn.aladhan.com/audio/adhans/a2.mp3",
+   "audio/mpeg"
+  ],
+  "a-wadee": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/002-wadea-alyamne__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "a-luhaidan": [
+   "https://archive.org/download/Nida2at_Al_Ma2adhin_up-by-muslem/011-mohamed-allhedan__up_by_muslem.mp3",
+   "audio/mpeg"
+  ],
+  "q-majed": [
+   "https://archive.org/download/IqamaMakkahIsha3111434SheikhMajedAbbas/Iqama%20-%20Makkah%20Isha%20%5B3-11-1434%5D%20Sheikh%20Majed%20Abbas.mp3",
+   "audio/mpeg"
+  ],
+  "q-basnawi": [
+   "https://archive.org/download/IqamaMakkahFajr3111434SheikhAhmadBasnawi/Iqama%20-%20Makkah%20Fajr%20%5B3-11-1434%5D%20Sheikh%20Ahmad%20Basnawi.mp3",
+   "audio/mpeg"
+  ],
+  "q-farouk": [
+   "https://archive.org/download/IqamaMakkahIsha1111434SheikhFaroukHadrawi/Iqama%20-%20Makkah%20Isha%20%5B1-11-1434%5D%20Sheikh%20Farouk%20Hadrawi.mp3",
+   "audio/mpeg"
+  ],
+  "q-nabawi": [
+   "https://archive.org/download/1420_20220701/%D8%A7%D8%AC%D9%85%D9%84%20%D8%B5%D9%88%D8%AA%20%D9%81%D9%8A%20%D8%A7%D9%82%D8%A7%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D9%88%D9%81%20%D8%AA%D8%B3%D9%85%D8%B9%D9%87%20%D9%85%D8%A7%20%D8%B4%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20%D8%B9%D8%A7%D9%85%201420%20%D9%87%D8%AC%D8%B1%D9%8A.m4a",
+   "audio/mp4"
+  ],
+  "q-labban": [
+   "https://archive.org/download/1981439i./fl.mp3",
+   "audio/mpeg"
+  ],
+  "q-free": [
+   "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/Iqamah.ogg/Iqamah.ogg.mp3",
+   "audio/mpeg"
+  ]
+ },
+ "quran": {
+  "abdurrahmaansudais": 192,
+  "mahermuaiqly": 128,
+  "saoodshuraym": 64,
+  "alafasy": 128,
+  "hudhaify": 128,
+  "muhammadayyoub": 128,
+  "shaatree": 128,
+  "abdulbasitmurattal": 192,
+  "husary": 128,
+  "minshawi": 128,
+  "Yasser_Ad-Dussary_128kbps": 0,
+  "Nasser_Alqatami_128kbps": 0,
+  "Abdullaah_3awwaad_Al-Juhaynee_128kbps": 0,
+  "Salah_Al_Budair_128kbps": 0,
+  "Muhsin_Al_Qasim_192kbps": 0,
+  "Ghamadi_40kbps": 0,
+  "Fares_Abbad_64kbps": 0,
+  "ahmed_ibn_ali_al_ajamy_128kbps": 0,
+  "Hani_Rifai_192kbps": 0,
+  "Abdullah_Basfar_192kbps": 0,
+  "Muhammad_Jibreel_128kbps": 0,
+  "Abdullah_Matroud_128kbps": 0,
+  "Khaalid_Abdullaah_al-Qahtaanee_192kbps": 0,
+  "Salaah_AbdulRahman_Bukhatir_128kbps": 0,
+  "khalefa_al_tunaiji_64kbps": 0,
+  "Ali_Jaber_64kbps": 0,
+  "Sahl_Yassin_128kbps": 0,
+  "Mohammad_al_Tablaway_128kbps": 0,
+  "mahmoud_ali_al_banna_32kbps": 0,
+  "Ayman_Sowaid_64kbps": 0,
+  "Abdul_Basit_Mujawwad_128kbps": 0,
+  "Husary_128kbps_Mujawwad": 0,
+  "Minshawy_Mujawwad_192kbps": 0
+ },
+ "ayahs": [
+  7,
+  286,
+  200,
+  176,
+  120,
+  165,
+  206,
+  75,
+  129,
+  109,
+  123,
+  111,
+  43,
+  52,
+  99,
+  128,
+  111,
+  110,
+  98,
+  135,
+  112,
+  78,
+  118,
+  64,
+  77,
+  227,
+  93,
+  88,
+  69,
+  60,
+  34,
+  30,
+  73,
+  54,
+  45,
+  83,
+  182,
+  88,
+  75,
+  85,
+  54,
+  53,
+  89,
+  59,
+  37,
+  35,
+  38,
+  29,
+  18,
+  45,
+  60,
+  49,
+  62,
+  55,
+  78,
+  96,
+  29,
+  22,
+  24,
+  13,
+  14,
+  11,
+  11,
+  18,
+  12,
+  12,
+  30,
+  52,
+  52,
+  44,
+  28,
+  28,
+  20,
+  56,
+  40,
+  31,
+  50,
+  40,
+  46,
+  42,
+  29,
+  19,
+  36,
+  25,
+  22,
+  17,
+  19,
+  26,
+  30,
+  20,
+  15,
+  21,
+  11,
+  8,
+  8,
+  19,
+  5,
+  8,
+  8,
+  11,
+  11,
+  8,
+  3,
+  9,
+  5,
+  4,
+  7,
+  3,
+  6,
+  3,
+  5,
+  4,
+  5,
+  6
+ ]
+}

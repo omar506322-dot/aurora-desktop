@@ -27,11 +27,33 @@ var siteFS embed.FS
 
 const appName = "مواقيت الصلاة"
 
-var reciters = map[string]int{"abdurrahmaansudais": 192, "mahermuaiqly": 128, "saoodshuraym": 64, "alafasy": 128, "hudhaify": 128, "muhammadayyoub": 128, "shaatree": 128, "abdulbasitmurattal": 192, "husary": 128, "minshawi": 128}
+// Recordings the program may download: the page's own list, generated with it.
+//
+//go:embed voices.json
+var voicesJSON []byte
 
-var calls = map[string][2]string{
-	"adhan": {"https://upload.wikimedia.org/wikipedia/commons/a/a7/Adhan%2C_Great_Mosque_of_Mecca_-_Jan_21%2C_2013.webm", "video/webm"},
-	"iqama": {"https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/Iqamah.ogg/Iqamah.ogg.mp3", "audio/mpeg"},
+var voices struct {
+	Calls map[string][2]string
+	Quran map[string]int // bitrate on cdn.islamic.network, or 0 for a folder on everyayah.com
+	Ayahs []int
+}
+
+func init() {
+	if err := json.Unmarshal(voicesJSON, &voices); err != nil {
+		panic(err)
+	}
+}
+
+func ayahURL(id string, rate, n int) string {
+	if rate > 0 {
+		return fmt.Sprintf("https://cdn.islamic.network/quran/audio/%d/ar.%s/%d.mp3", rate, id, n)
+	}
+	s := 0
+	for n > voices.Ayahs[s] {
+		n -= voices.Ayahs[s]
+		s++
+	}
+	return fmt.Sprintf("https://everyayah.com/data/%s/%03d%03d.mp3", id, s+1, n)
 }
 
 var (
@@ -120,7 +142,7 @@ func handler(key, host, dir string) http.Handler {
 	}
 	m.HandleFunc("GET /audio/call/{name}", func(w http.ResponseWriter, r *http.Request) {
 		n := r.PathValue("name")
-		c, ok := calls[n]
+		c, ok := voices.Calls[n]
 		if !ok {
 			http.NotFound(w, r)
 			return
@@ -130,12 +152,12 @@ func handler(key, host, dir string) http.Handler {
 	m.HandleFunc("GET /audio/quran/{id}/{n}", func(w http.ResponseWriter, r *http.Request) {
 		id := r.PathValue("id")
 		n, err := strconv.Atoi(r.PathValue("n"))
-		rate, ok := reciters[id]
+		rate, ok := voices.Quran[id]
 		if !ok || err != nil || n < 1 || n > 6236 {
 			http.NotFound(w, r)
 			return
 		}
-		send(w, r, fmt.Sprintf("https://cdn.islamic.network/quran/audio/%d/ar.%s/%d.mp3", rate, id, n), filepath.Join(dir, "audio", id, strconv.Itoa(n)+".mp3"), "audio/mpeg")
+		send(w, r, ayahURL(id, rate, n), filepath.Join(dir, "audio", id, strconv.Itoa(n)+".mp3"), "audio/mpeg")
 	})
 	m.HandleFunc("POST /api/notify", func(w http.ResponseWriter, r *http.Request) {
 		var b struct{ Title, Sub string }
